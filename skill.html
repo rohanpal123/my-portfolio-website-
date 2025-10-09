@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Rohan Pal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="skill.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">Rohan Pal</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html" class="active">Skills</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#" class="contact-btn">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Skills Section -->
+  <section class="skills-section">
+    <h2 class="fade-text">My Skills</h2>
+    <p class="intro-text">I have honed my technical and creative skills to deliver clean, efficient, and beautiful digital work.</p>
+
+    <div class="skills-container">
+      <div class="skill">
+        <h3>HTML</h3>
+        <div class="bar">
+          <div class="progress html"></div>
+        </div>
+        <span>95%</span>
+      </div>
+
+      <div class="skill">
+        <h3>CSS</h3>
+        <div class="bar">
+          <div class="progress css"></div>
+        </div>
+        <span>90%</span>
+      </div>
+
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="bar">
+          <div class="progress js"></div>
+        </div>
+        <span>80%</span>
+      </div>
+
+      <div class="skill">
+        <h3>PHP</h3>
+        <div class="bar">
+          <div class="progress php"></div>
+        </div>
+        <span>85%</span>
+      </div>
+
+      <div class="skill">
+        <h3>MySQL</h3>
+        <div class="bar">
+          <div class="progress mysql"></div>
+        </div>
+        <span>88%</span>
+      </div>
+
+      <div class="skill">
+        <h3>UI/UX Design</h3>
+        <div class="bar">
+          <div class="progress uiux"></div>
+        </div>
+        <span>75%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Rohan Pal. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Fade-in animation for heading
+    window.addEventListener("load", () => {
+      const fadeText = document.querySelector(".fade-text");
+      fadeText.style.opacity = "1";
+      fadeText.style.transform = "translateY(0)";
+    });
+
+    // Animate progress bars
+    window.onload = () => {
+      document.querySelectorAll(".progress").forEach(bar => {
+        bar.style.width = bar.dataset.width;
+      });
+    };
+  </script>
+
+</body>
+</html>

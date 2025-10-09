@@ -1,0 +1,117 @@
+/* === Global Styles === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(to right, #fff7ed, #f5d7b0);
+    color: #5a3e10;
+  }
+  
+  /* === Header === */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+    background: transparent;
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #5a3e10;
+    text-shadow: 1px 1px 6px #c49a6c;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #000;
+    margin: 0 18px;
+    font-size: 17px;
+    transition: 0.3s;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    color: #5a3e10;
+    font-weight: 600;
+  }
+  
+  /* === Contact Section === */
+  .contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+  }
+  
+  .contact-container {
+    background: #fff3e0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(140, 100, 50, 0.1);
+    padding: 50px;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+  }
+  
+  .contact-container h2 {
+    font-size: 28px;
+    color: #4b2f08;
+    margin-bottom: 10px;
+  }
+  
+  .contact-container p {
+    color: #6d4c1a;
+    font-size: 16px;
+    margin-bottom: 25px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #c49a6c;
+    border-radius: 8px;
+    background: #fffaf3;
+    font-size: 15px;
+    color: #5a3e10;
+  }
+  
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    border-color: #5a3e10;
+    outline: none;
+  }
+  
+  .contact-form button {
+    background: #5a3e10;
+    color: #fff;
+    border: none;
+    padding: 14px 0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .contact-form button:hover {
+    background: #7a5515;
+  }
+  
+  /* === Footer === */
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: #5a3e10;
+    font-size: 15px;
+  }
+  
+  

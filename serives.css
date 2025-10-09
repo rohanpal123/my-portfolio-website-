@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to right, #fff7ef, #f6d9b2);
+    color: #2b1b00;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+  }
+  
+  .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #6d4500;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  
+  .nav-links a:hover,
+  .nav-links .active {
+    color: #6d4500;
+  }
+  
+  .contact-btn {
+    background: #f8e1c4;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 2px solid #6d4500;
+    color: #6d4500;
+    font-weight: 600;
+  }
+  
+  .contact-btn:hover {
+    background: #6d4500;
+    color: white;
+  }
+  
+  /* Services Section */
+  .services-section {
+    text-align: center;
+    padding: 80px 100px;
+  }
+  
+  .services-section h2 {
+    font-size: 2.5rem;
+    color: #3b2600;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1.5s ease;
+  }
+  
+  .intro-text {
+    font-size: 1.1rem;
+    color: #3b2600;
+    margin-bottom: 50px;
+  }
+  
+  /* Service Cards */
+  .service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  .service-card {
+    width: 250px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 2px solid #6d4500;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.4s;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-10px);
+    background: #f8e1c4;
+  }
+  
+  .icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .service-card h3 {
+    font-size: 1.3rem;
+    color: #3b2600;
+    margin-bottom: 10px;
+  }
+  
+  .service-card p {
+    font-size: 0.95rem;
+    color: #3b2600;
+    line-height: 1.6;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: #3b2600;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  

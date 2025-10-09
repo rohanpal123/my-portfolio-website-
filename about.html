@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Rohan Pal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <h1 class="logo">Rohan Pal</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#" class="contact-btn">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="about-text">
+      <h2 class="fade-text">About Me</h2>
+      <p>
+        Hello! I’m <strong>Rohan Pal</strong>, a passionate Web Designer and Developer dedicated to creating
+        beautiful, user-friendly digital experiences. I love crafting modern websites with clean interfaces,
+        smooth animations, and responsive layouts.
+      </p>
+      <p>
+        I specialize in front-end development, turning creative designs into functional websites using HTML,
+        CSS, JavaScript, and frameworks. Every project I work on reflects my love for design and innovation.
+      </p>
+      <button class="btn" onclick="downloadCV()">Download CV</button>
+    </div>
+
+    <div class="about-img">
+      <img src="profile.jpg" alt="Rohan Pal">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Rohan Pal. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Fade-in animation for text
+    window.addEventListener("load", () => {
+      const fadeText = document.querySelector(".fade-text");
+      fadeText.style.opacity = "1";
+      fadeText.style.transform = "translateY(0)";
+    });
+
+    // Download CV alert or link
+    function downloadCV() {
+      alert("Your CV will start downloading soon!");
+      window.location.href = "RohanPal-CV.pdf"; // change filename if needed
+    }
+  </script>
+
+</body>
+</html>
+

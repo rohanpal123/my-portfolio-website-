@@ -1,0 +1,122 @@
+/* Typography & Reset */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #fffaf4, #fddfbd);
+    color: #3e2a00;
+}
+
+/* Navbar (reuse if not already added) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: transparent;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3e2a00;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #3e2a00;
+    font-weight: 500;
+}
+
+.contact-btn {
+    margin-left: 20px;
+    padding: 10px 20px;
+    border: 2px solid #3e2a00;
+    border-radius: 15px;
+    background-color: transparent;
+    color: #3e2a00;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #3e2a00;
+    color: #fff;
+}
+
+/* Blog Section */
+.blogs-container {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #3e2a00;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.15);
+    margin-bottom: 10px;
+}
+
+.blogs-subtext {
+    color: #5c4033;
+    margin-bottom: 50px;
+    font-size: 18px;
+}
+
+/* Blog Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Blog Card */
+.blog-card {
+    background: #fffaf0;
+    border: 2px solid #3e2a00;
+    border-radius: 15px;
+    padding: 25px 20px;
+    text-align: left;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+}
+
+.blog-card h3 {
+    font-size: 20px;
+    color: #3e2a00;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.blog-card p {
+    color: #5c4033;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.blog-card a {
+    text-decoration: none;
+    color: #3e2a00;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.blog-card a:hover {
+    color: #7b4c00;
+}
+
